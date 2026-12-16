@@ -1,7 +1,5 @@
 # Закрывающий тег
 
-Учебный проект Яндекс Практикума о первых этапах изучения вёрстки. Восемь карточек с CSS-фильтрами, анимация лайков и окно сохранения.
+[Репозиторий проекта](https://github.com/GenaGrabl1/zakrivayuschiy-teg-ad)
 
-Для локального просмотра откройте `index.html` через локальный HTTP-сервер, например `python -m http.server 8000`, и перейдите на http://localhost:8000.
-
-Иллюстрация фургона из учебного макета. Копия исходного изображения доступна в [репозитории StarostinLF](https://github.com/StarostinLF/zakrivayuschiy-teg-f/blob/main/images/car.png).
+[Опубликованный сайт](https://genagrabl1.github.io/zakrivayuschiy-teg-ad/)
