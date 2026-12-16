@@ -59,13 +59,21 @@
 }
 
 @keyframes heart-pulse {
-  from, to { transform: scale(1); }
-  50% { transform: scale(1.25); }
+  from, to {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.25);
+  }
 }
 
 @keyframes sparks-flash {
-  from, to { opacity: 0; }
-  50% { opacity: 1; }
+  from, to {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
